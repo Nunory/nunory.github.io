@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+echo "Ryoku Custom: instalador em desenvolvimento."
+exit 1
